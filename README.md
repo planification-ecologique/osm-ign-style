@@ -2,7 +2,7 @@
 
 Comparateur cartographique : à gauche (ou sous le rideau), des tuiles [OpenStreetMap](https://www.openstreetmap.org/) rendues dans un style proche du **PLAN IGN** ; à droite, le PLAN IGN officiel de la [Géoplateforme](https://data.geopf.fr/).
 
-Le dépôt ne contient qu’un fichier : [`osm-vs-ign-comparateur.html`](osm-vs-ign-comparateur.html). Pas de build, pas de dépendance npm.
+Le comparateur est le fichier [`osm-vs-ign-comparateur.html`](osm-vs-ign-comparateur.html). Pas de build, pas de dépendance npm. [`robots.txt`](robots.txt) interdit l’exploration (`Disallow: /`) ; la page HTML porte aussi `<meta name="robots" content="noindex, nofollow">`.
 
 ## Ouvrir le comparateur
 
